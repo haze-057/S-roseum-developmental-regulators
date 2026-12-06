@@ -6,6 +6,15 @@ This project identifies candidate homologs of bacterial developmental regulators
 
 The workflow includes forward and reciprocal BLASTP searches, comparison of genomic neighborhoods (synteny), and identification of BldC-like–SALP gene pairs in related genomes. Chromosomal and plasmid-associated candidates are analyzed separately where appropriate.
 
+## Cloning the directory
+
+Clone the repository and navigate to its root directory:
+
+```bash
+git clone https://github.com/haze-057/S-roseum-developmental-regulators.git
+cd S-roseum-developmental-regulators
+```
+
 ## Requirements
 
 The analysis requires Python 3.11 or later, Bash, NCBI BLAST+ (`blastp`, `makeblastdb`, `blastdbcmd`), NCBI Datasets CLI (`datasets`), `curl`, and `unzip`. Python dependencies are listed in `requirements.txt`.
@@ -106,6 +115,7 @@ These are computational predictions based on sequence similarity and annotated g
 
 ## Analysis workflow
 
+```mermaid
 flowchart TB
     subgraph DOWNLOAD["DATA DOWNLOADING"]
         direction TB
@@ -209,3 +219,4 @@ flowchart TB
     class S0,SM,S1,S2,S3,S4,SO synteny
     class P0,P1,P2,P3,P4,PO proximity
     class W utility
+```
