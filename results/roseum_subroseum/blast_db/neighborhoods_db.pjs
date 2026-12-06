@@ -1,0 +1,24 @@
+{
+  "version": "1.2",
+  "dbname": "neighborhoods_db",
+  "dbtype": "Protein",
+  "db-version": 5,
+  "description": "/home/hello/projects/S_roseum_minireview/S_roseum_reg_genes_analysis/results/roseum_subroseum/neighborhoods.faa",
+  "number-of-letters": 9408,
+  "number-of-sequences": 41,
+  "last-updated": "2026-12-06T16:30:00",
+  "number-of-volumes": 1,
+  "bytes-total": 73194,
+  "bytes-to-cache": 9978,
+  "files": [
+    "neighborhoods_db.pdb",
+    "neighborhoods_db.phr",
+    "neighborhoods_db.pin",
+    "neighborhoods_db.pog",
+    "neighborhoods_db.pos",
+    "neighborhoods_db.pot",
+    "neighborhoods_db.psq",
+    "neighborhoods_db.ptf",
+    "neighborhoods_db.pto"
+  ]
+}

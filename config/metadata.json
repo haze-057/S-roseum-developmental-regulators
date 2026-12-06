@@ -1,0 +1,389 @@
+{
+  "genomes": {
+    "S_roseum": {
+      "scientific_name": "Streptosporangium roseum",
+      "assembly_accession": "GCF_000024865.1",
+      "assembly_level": "Complete Genome",
+      "assembly_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000024865.1/",
+      "files": {
+        "genome": "data/S_roseum/GCF_000024865.1_ASM2486v1_genomic.fna",
+        "genbank": "data/S_roseum/GCF_000024865.1_ASM2486v1_genomic.gbff",
+        "proteome": "data/S_roseum/GCF_000024865.1_ASM2486v1_protein.faa"
+      }
+    },
+    "S_coelicolor": {
+      "scientific_name": "Streptomyces coelicolor",
+      "assembly_accession": "GCF_000203835.1",
+      "assembly_level": "Complete Genome",
+      "assembly_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000203835.1/",
+      "files": {
+        "genome": "data/S_coelicolor/GCF_000203835.1_ASM20383v1_genomic.fna",
+        "genbank": "data/S_coelicolor/GCF_000203835.1_ASM20383v1_genomic.gbff",
+        "proteome": "data/S_coelicolor/GCF_000203835.1_ASM20383v1_protein.faa"
+      }
+    },
+    "A_missouriensis": {
+      "scientific_name": "Actinoplanes missouriensis",
+      "assembly_accession": "GCF_000284295.1",
+      "assembly_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000284295.1/",
+      "files": {
+        "genome": "data/A_missouriensis/GCF_000284295.1_ASM28429v1_genomic.fna",
+        "genbank": "data/A_missouriensis/GCF_000284295.1_ASM28429v1_genomic.gbff",
+        "proteome": "data/A_missouriensis/GCF_000284295.1_ASM28429v1_protein.faa"
+      }
+    },
+    "S_vulgare": {
+      "scientific_name": "Sphaerisporangium vulgare",
+      "assembly_accession": "GCF_042428775.1",
+      "assembly_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_042428775.1/",
+      "files": {
+        "genome": "data/S_vulgare/GCF_042428775.1_ASM4242877v1_genomic.fna",
+        "genbank": "data/S_vulgare/GCF_042428775.1_ASM4242877v1_genomic.gbff",
+        "proteome": "data/S_vulgare/GCF_042428775.1_ASM4242877v1_protein.faa"
+      }
+    },
+    "S_aureirubrum": {
+      "scientific_name": "Sphaerisporangium aureirubrum",
+      "assembly_accession": "GCF_042658925.1",
+      "assembly_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_042658925.1/",
+      "files": {
+        "genome": "data/Sphaerisporangium_aureirubrum/GCF_042658925.1_ASM4265892v1_genomic.fna",
+        "genbank": "data/Sphaerisporangium_aureirubrum/GCF_042658925.1_ASM4265892v1_genomic.gbff",
+        "proteome": "data/Sphaerisporangium_aureirubrum/GCF_042658925.1_ASM4265892v1_protein.faa"
+      }
+    },
+    "F_alni": {
+      "scientific_name": "Frankia alni",
+      "assembly_accession": "GCF_000058485.1",
+      "assembly_url": "https://www.ncbi.nlm.nih.gov/datasets/genome/GCF_000058485.1/",
+      "files": {
+        "genome": "data/F_alni/GCF_000058485.1_ASM5848v1_genomic.fna",
+        "genbank": "data/F_alni/GCF_000058485.1_ASM5848v1_genomic.gbff",
+        "proteome": "data/F_alni/GCF_000058485.1_ASM5848v1_protein.faa"
+      }
+    },
+    "S_canum": {
+      "strain": "CGMCC 4.2126",
+      "assembly_accession": "GCF_900113865.1",
+      "files": {
+        "genome": "data/S_canum/ncbi_dataset/data/GCF_900113865.1/GCF_900113865.1_IMG-taxon_2667527412_annotated_assembly_genomic.fna",
+        "genbank": "data/S_canum/ncbi_dataset/data/GCF_900113865.1/genomic.gbff",
+        "proteome": "data/S_canum/ncbi_dataset/data/GCF_900113865.1/protein.faa"
+      }
+    },
+    "S_minutum": {
+      "strain": "M26",
+      "assembly_accession": "GCF_002149035.1",
+      "files": {
+        "genome": "data/S_minutum/ncbi_dataset/data/GCF_002149035.1/GCF_002149035.1_ASM214903v1_genomic.fna",
+        "genbank": "data/S_minutum/ncbi_dataset/data/GCF_002149035.1/genomic.gbff",
+        "proteome": "data/S_minutum/ncbi_dataset/data/GCF_002149035.1/protein.faa"
+      }
+    },
+    "S_album": {
+      "strain": "DSM 43023",
+      "assembly_accession": "GCF_014203795.1",
+      "files": {
+        "genome": "data/S_album/ncbi_dataset/data/GCF_014203795.1/GCF_014203795.1_ASM1420379v1_genomic.fna",
+        "genbank": "data/S_album/ncbi_dataset/data/GCF_014203795.1/genomic.gbff",
+        "proteome": "data/S_album/ncbi_dataset/data/GCF_014203795.1/protein.faa"
+      }
+    },
+    "S_subroseum": {
+      "strain": "CGMCC 4.2132",
+      "assembly_accession": "GCF_900188345.1",
+      "files": {
+        "genome": "data/S_subroseum/ncbi_dataset/data/GCF_900188345.1/GCF_900188345.1_IMG-taxon_2671180041_annotated_assembly_genomic.fna",
+        "genbank": "data/S_subroseum/ncbi_dataset/data/GCF_900188345.1/genomic.gbff",
+        "proteome": "data/S_subroseum/ncbi_dataset/data/GCF_900188345.1/protein.faa"
+      }
+    },
+    "S_lutulentum": {
+      "strain": "DSM 46740",
+      "assembly_accession": "GCF_030811455.1",
+      "files": {
+        "genome": "data/S_lutulentum/ncbi_dataset/data/GCF_030811455.1/GCF_030811455.1_ASM3081145v1_genomic.fna",
+        "genbank": "data/S_lutulentum/ncbi_dataset/data/GCF_030811455.1/genomic.gbff",
+        "proteome": "data/S_lutulentum/ncbi_dataset/data/GCF_030811455.1/protein.faa"
+      }
+    },
+    "S_carneum": {
+      "strain": "VKM Ac-2007",
+      "assembly_accession": "GCF_027922005.1",
+      "files": {
+        "genome": "data/S_carneum/ncbi_dataset/data/GCF_027922005.1/GCF_027922005.1_ASM2792200v1_genomic.fna",
+        "genbank": "data/S_carneum/ncbi_dataset/data/GCF_027922005.1/genomic.gbff",
+        "proteome": "data/S_carneum/ncbi_dataset/data/GCF_027922005.1/protein.faa"
+      }
+    },
+    "S_fragile": {
+      "strain": "JCM 6242",
+      "assembly_accession": "GCF_039534445.1",
+      "files": {
+        "genome": "data/S_fragile/ncbi_dataset/data/GCF_039534445.1/GCF_039534445.1_ASM3953444v1_genomic.fna",
+        "genbank": "data/S_fragile/ncbi_dataset/data/GCF_039534445.1/genomic.gbff",
+        "proteome": "data/S_fragile/ncbi_dataset/data/GCF_039534445.1/protein.faa"
+      }
+    },
+    "S_oxazolinicum": {
+      "strain": "JCM 17388",
+      "assembly_accession": "GCF_039537505.1",
+      "files": {
+        "genome": "data/S_oxazolinicum/ncbi_dataset/data/GCF_039537505.1/GCF_039537505.1_ASM3953750v1_genomic.fna",
+        "genbank": "data/S_oxazolinicum/ncbi_dataset/data/GCF_039537505.1/genomic.gbff",
+        "proteome": "data/S_oxazolinicum/ncbi_dataset/data/GCF_039537505.1/protein.faa"
+      }
+    },
+    "S_amethystogenes": {
+      "strain": "NRRL B-2639",
+      "assembly_accession": "GCF_000721075.1",
+      "files": {
+        "genome": "data/S_amethystogenes/ncbi_dataset/data/GCF_000721075.1/GCF_000721075.1_ASM72107v1_genomic.fna",
+        "genbank": "data/S_amethystogenes/ncbi_dataset/data/GCF_000721075.1/genomic.gbff",
+        "proteome": "data/S_amethystogenes/ncbi_dataset/data/GCF_000721075.1/protein.faa"
+      }
+    }
+  },
+  "reference_proteins": {
+    "SsgB": {
+      "organism": "S_coelicolor",
+      "accession": "Q9L268",
+      "database": "UniProt",
+      "url": "https://www.uniprot.org/uniprotkb/Q9L268/entry",
+      "fasta": "data/reference_proteins/SsgB.faa",
+      "fasta_url": "https://rest.uniprot.org/uniprotkb/Q9L268.fasta",
+      "literature_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3012939/"
+    },
+    "BldD": {
+      "organism": "S_coelicolor",
+      "accession": "Q7AKQ8",
+      "database": "UniProt",
+      "locus_tag": "SCO1489",
+      "url": "https://www.uniprot.org/uniprotkb/Q7AKQ8/entry",
+      "fasta_url": "https://rest.uniprot.org/uniprotkb/Q7AKQ8.fasta",
+      "literature_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5446613/",
+      "fasta": "data/reference_proteins/BldD.faa"
+    },
+    "BldC": {
+      "organism": "S_coelicolor",
+      "accession": "Q9RKJ5",
+      "database": "UniProt",
+      "locus_tag": "SCO4091",
+      "url": "https://www.uniprot.org/uniprotkb/Q9RKJ5/entry",
+      "fasta_url": "https://rest.uniprot.org/uniprotkb/Q9RKJ5.fasta",
+      "literature_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9487487/",
+      "fasta": "data/reference_proteins/BldC.faa"
+    },
+    "WhiA": {
+      "organism": "S_coelicolor",
+      "accession": "Q9Z515",
+      "database": "UniProt",
+      "locus_tag": "SCO1950",
+      "url": "https://www.uniprot.org/uniprotkb/Q9Z515/entry",
+      "fasta_url": "https://rest.uniprot.org/uniprotkb/Q9Z515.fasta",
+      "literature_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4850268/",
+      "fasta": "data/reference_proteins/WhiA.faa"
+    },
+    "WhiB": {
+      "organism": "S_coelicolor",
+      "accession": "Q7AKN0",
+      "database": "UniProt",
+      "locus_tag": "SCO3034",
+      "url": "https://www.uniprot.org/uniprotkb/Q7AKN0/entry",
+      "fasta_url": "https://rest.uniprot.org/uniprotkb/Q7AKN0.fasta",
+      "literature_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4850268/",
+      "fasta": "data/reference_proteins/WhiB.faa"
+    },
+    "BldM": {
+      "organism": "S_coelicolor",
+      "accession": "Q7AKI8",
+      "database": "UniProt",
+      "locus_tag": "SCO4768",
+      "url": "https://www.uniprot.org/uniprotkb/Q7AKI8/entry",
+      "fasta_url": "https://rest.uniprot.org/uniprotkb/Q7AKI8.fasta",
+      "literature_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4125116/",
+      "fasta": "data/reference_proteins/BldM.faa"
+    },
+    "BldN": {
+      "organism": "S_coelicolor",
+      "accession": "Q9WX11",
+      "database": "UniProt",
+      "locus_tag": "SCO3323",
+      "url": "https://www.uniprot.org/uniprotkb/Q9WX11/entry",
+      "fasta_url": "https://rest.uniprot.org/uniprotkb/Q9WX11.fasta",
+      "literature_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC94633/",
+      "fasta": "data/reference_proteins/BldN.faa"
+    },
+    "AdpA": {
+      "organism": "S_coelicolor",
+      "accession": "CAB87229.1",
+      "database": "NCBI Protein",
+      "locus_tag": "SCO2792",
+      "url": "https://www.ncbi.nlm.nih.gov/protein/CAB87229.1",
+      "fasta_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=CAB87229.1&rettype=fasta&retmode=text",
+      "literature_url": "https://journals.asm.org/doi/10.1128/mbio.03862-21",
+      "fasta": "data/reference_proteins/AdpA.faa"
+    },
+    "WhiG": {
+      "organism": "S_coelicolor",
+      "accession": "P17211",
+      "database": "UniProt",
+      "locus_tag": "SCO5621",
+      "url": "https://www.uniprot.org/uniprotkb/P17211/entry",
+      "fasta_url": "https://rest.uniprot.org/uniprotkb/P17211.fasta",
+      "literature_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4255298/",
+      "fasta": "data/reference_proteins/WhiG.faa"
+    },
+    "WhiI": {
+      "organism": "S_coelicolor",
+      "accession": "O69859",
+      "database": "UniProt",
+      "locus_tag": "SCO6029",
+      "url": "https://www.uniprot.org/uniprotkb/O69859/entry",
+      "fasta_url": "https://rest.uniprot.org/uniprotkb/O69859.fasta",
+      "literature_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4125116/",
+      "fasta": "data/reference_proteins/WhiI.faa"
+    },
+    "BldD_A_missouriensis": {
+      "organism": "A_missouriensis",
+      "scientific_name": "Actinoplanes missouriensis",
+      "accession": "381374621",
+      "database": "NCBI Protein UID",
+      "url": "https://www.ncbi.nlm.nih.gov/protein/381374621",
+      "fasta_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=protein&id=381374621&rettype=fasta&retmode=text",
+      "literature_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5446613/",
+      "fasta": "data/reference_proteins/BldD_A_missouriensis.faa"
+    }
+  },
+  "analyses": {
+    "developmental_regulators": {
+      "SsgB": {
+        "reference": "SsgB",
+        "flank_cds": 10,
+        "targets": [
+          {
+            "genome": "S_roseum"
+          }
+        ]
+      },
+      "BldD": {
+        "reference": "BldD",
+        "flank_cds": 10,
+        "targets": [
+          {
+            "genome": "S_roseum"
+          }
+        ]
+      },
+      "BldC": {
+        "reference": "BldC",
+        "flank_cds": 10,
+        "targets": [
+          {
+            "genome": "S_roseum"
+          }
+        ]
+      },
+      "WhiA": {
+        "reference": "WhiA",
+        "flank_cds": 10,
+        "targets": [
+          {
+            "genome": "S_roseum"
+          }
+        ]
+      },
+      "WhiB": {
+        "reference": "WhiB",
+        "flank_cds": 10,
+        "targets": [
+          {
+            "genome": "S_roseum"
+          }
+        ]
+      },
+      "BldM": {
+        "reference": "BldM",
+        "flank_cds": 10,
+        "targets": [
+          {
+            "genome": "S_roseum"
+          }
+        ]
+      },
+      "BldN": {
+        "reference": "BldN",
+        "flank_cds": 10,
+        "targets": [
+          {
+            "genome": "S_roseum"
+          }
+        ]
+      },
+      "AdpA": {
+        "reference": "AdpA",
+        "flank_cds": 10,
+        "targets": [
+          {
+            "genome": "S_roseum"
+          }
+        ]
+      },
+      "WhiG": {
+        "reference": "WhiG",
+        "flank_cds": 10,
+        "targets": [
+          {
+            "genome": "S_roseum"
+          }
+        ]
+      },
+      "WhiI": {
+        "reference": "WhiI",
+        "flank_cds": 10,
+        "targets": [
+          {
+            "genome": "S_roseum"
+          }
+        ]
+      }
+    }, 
+    "bldc_salp_comparison": {
+      "queries": {
+        "BldC_chr": "WP_012895355.1",
+        "BldC_pl": "WP_043658718.1",
+        "SALP_chr": "WP_012892610.1",
+        "SALP_pl": "WP_012895742.1"
+      },
+      "target_genomes": [
+        "S_canum",
+        "S_minutum",
+        "S_album",
+        "S_subroseum",
+        "S_lutulentum",
+        "S_carneum",
+        "S_fragile",
+        "S_oxazolinicum",
+        "S_amethystogenes"
+      ]
+    }
+  },
+  "extracted_proteins": {
+    "S_roseum_pl_SALP": {
+      "organism": "S_roseum",
+      "protein_id": "WP_012895742.1",
+      "database": "NCBI RefSeq",
+      "url": "https://www.ncbi.nlm.nih.gov/protein/WP_012895742.1",
+      "blast_db": "data/blast_db/S_roseum_proteins",
+      "fasta": "data/reference_proteins/S_roseum_pl_SALP.faa"
+    },
+    "S_roseum_chr_SALP": {
+      "organism": "S_roseum",
+      "protein_id": "WP_012892610.1",
+      "database": "NCBI RefSeq",
+      "url": "https://www.ncbi.nlm.nih.gov/protein/WP_012892610.1",
+      "blast_db": "data/blast_db/S_roseum_proteins",
+      "fasta": "data/reference_proteins/S_roseum_chr_SALP.faa"
+    }
+  }
+}

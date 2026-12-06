@@ -1,0 +1,6 @@
+biopython==1.88
+pandas==3.1.1
+pydantic==2.14.4
+pygenomeviz==1.7.0
+matplotlib==3.11.2
+requests==2.34.2
